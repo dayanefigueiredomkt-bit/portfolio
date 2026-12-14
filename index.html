@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dayane Figues · Edição de vídeo e videomaker em João Pessoa</title>
+<meta name="description" content="Roteiro, gravação com celular e edição, com cuidado de produtora. Portfólio de Dayane Figues, editora de vídeo e videomaker em João Pessoa, PB.">
+<link rel="canonical" href="https://dayanefigueiredomkt-bit.github.io/portfolio/">
+<meta property="og:title" content="Dayane Figues · Seu conteúdo do jeito que as pessoas param para assistir">
+<meta property="og:description" content="Roteiro, gravação com celular e edição, com cuidado de produtora.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dayanefigueiredomkt-bit.github.io/portfolio/">
+<meta property="og:image" content="https://dayanefigueiredomkt-bit.github.io/portfolio/capas/3.jpg">
+<meta name="theme-color" content="#0F0F0F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bordo:#6B1E2E;--bordo-claro:#8A2A3D;--preto:#0F0F0F;--preto-2:#171214;
+  --branco:#FAF7F5;--dourado:#C9A45C;--cinza:#B9AFAB;
+  --raio:18px;--max:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--preto);color:var(--branco);font-family:Poppins,system-ui,sans-serif;font-size:16px;line-height:1.65;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 22px}
+.pendente{background:rgba(201,164,92,.16);color:var(--dourado);border:1px dashed var(--dourado);border-radius:6px;padding:0 6px;font-size:.85em;white-space:nowrap}
+
+/* tipografia */
+.kicker{font-family:Anton,sans-serif;letter-spacing:.2em;text-transform:uppercase;font-size:13px;color:var(--dourado)}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.01em}
+h1{font-size:clamp(2.3rem,6.2vw,4.6rem)}
+h2{font-size:clamp(1.9rem,4.4vw,3.1rem)}
+h3{font-size:1.35rem}
+h1 em,h2 em{font-style:italic;color:var(--dourado)}
+.apoio{color:var(--cinza);font-size:1.05rem;max-width:36em}
+
+/* topo fixo */
+.barra{position:fixed;inset:0 0 auto 0;z-index:40;transition:background .3s,backdrop-filter .3s}
+.barra.solida{background:rgba(15,15,15,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,164,92,.18)}
+.barra .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.marca{font-family:'Playfair Display',serif;font-size:1.25rem;text-decoration:none}
+.marca b{font-family:Anton,sans-serif;font-weight:400;color:var(--dourado);letter-spacing:.08em;font-size:.95rem;margin-left:6px}
+.menu{display:flex;gap:26px;align-items:center;font-size:.9rem}
+.menu a{text-decoration:none;color:var(--cinza)}
+.menu a:hover{color:var(--branco)}
+.menu a.btn-zap,.menu a.btn-zap:hover{color:var(--preto)}
+.progresso{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--bordo-claro),var(--dourado))}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:600;font-size:1rem;text-decoration:none;border-radius:999px;padding:15px 28px;transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:0}
+.btn-zap{background:var(--dourado);color:var(--preto);box-shadow:0 8px 30px rgba(201,164,92,.28)}
+.btn-zap:hover{transform:translateY(-2px);box-shadow:0 12px 36px rgba(201,164,92,.4)}
+.btn-zap svg{width:20px;height:20px}
+.btn-linha{color:var(--branco);border:1px solid rgba(250,247,245,.35);background:transparent}
+.btn-linha:hover{border-color:var(--dourado);color:var(--dourado)}
+
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:110px 0 70px;background:
+  radial-gradient(60% 55% at 85% 30%,rgba(107,30,46,.55),transparent 70%),
+  radial-gradient(40% 40% at 5% 90%,rgba(107,30,46,.35),transparent 70%),var(--preto)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero .kicker{display:block;margin-bottom:22px}
+.hero h1{margin-bottom:22px}
+.hero .apoio{margin-bottom:34px}
+.acoes{display:flex;gap:14px;flex-wrap:wrap}
+.hero-video{position:relative;justify-self:center;width:min(100%,340px)}
+.hero-video .tela{aspect-ratio:9/16;border-radius:28px;overflow:hidden;border:1px solid rgba(201,164,92,.45);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 8px rgba(107,30,46,.25)}
+.hero-video .selo{position:absolute;left:-28px;bottom:42px;background:var(--bordo);border:1px solid var(--dourado);border-radius:14px;padding:12px 16px;transform:rotate(-4deg);font-family:'Playfair Display',serif;font-style:italic;font-size:1rem;line-height:1.25;box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.hero-video .selo span{display:block;font-family:Anton,sans-serif;font-style:normal;letter-spacing:.14em;font-size:.7rem;color:var(--dourado)}
+
+/* faixa que corre */
+.faixa{background:var(--bordo);border-block:1px solid rgba(201,164,92,.5);overflow:hidden;padding:14px 0}
+.faixa .trilho{display:flex;gap:40px;width:max-content;animation:correr 32s linear infinite}
+.faixa span{font-family:Anton,sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:15px;white-space:nowrap}
+.faixa span::after{content:"✦";color:var(--dourado);margin-left:40px}
+@keyframes correr{to{transform:translateX(-50%)}}
+
+/* seções */
+section{position:relative}
+.secao{padding:110px 0}
+.cab{margin-bottom:48px}
+.cab .kicker{display:block;margin-bottom:14px}
+.cab h2{margin-bottom:14px}
+.claro{background:var(--branco);color:var(--preto)}
+.claro .apoio{color:#5d5552}
+.claro .kicker{color:var(--bordo)}
+.claro h2 em{color:var(--bordo)}
+.filete{height:1px;background:linear-gradient(90deg,transparent,rgba(201,164,92,.6),transparent);position:relative}
+.filete::after{content:"";position:absolute;left:50%;top:-3px;width:7px;height:7px;border-radius:50%;background:var(--dourado);box-shadow:0 0 14px var(--dourado);transform:translateX(-50%)}
+
+/* cartão de vídeo */
+.video{position:relative;aspect-ratio:9/16;border-radius:var(--raio);overflow:hidden;background:
+  radial-gradient(80% 60% at 30% 20%,rgba(138,42,61,.7),transparent 70%),linear-gradient(160deg,#241418,#0F0F0F);cursor:pointer;isolation:isolate}
+.video video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s,transform .6s}
+.video.pronto video{opacity:1}
+.video:hover video{transform:scale(1.03)}
+.video .vazio{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:20px;color:rgba(250,247,245,.55);font-size:.8rem}
+.video .vazio b{font-family:Anton,sans-serif;font-weight:400;font-size:2.6rem;color:rgba(201,164,92,.5);letter-spacing:.05em}
+.video.pronto .vazio{display:none}
+.video .play{position:absolute;right:14px;bottom:14px;width:46px;height:46px;border-radius:50%;background:rgba(15,15,15,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(201,164,92,.6);display:grid;place-items:center;z-index:2;transition:background .2s}
+.video .play svg{width:16px;height:16px;fill:var(--dourado);margin-left:2px}
+.video:hover .play{background:var(--bordo)}
+
+/* destaques */
+.destaques{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.destaque .video{border:1px solid rgba(201,164,92,.35);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.destaque .num{font-family:Anton,sans-serif;color:var(--dourado);font-size:.85rem;letter-spacing:.18em;margin:20px 0 6px;display:block}
+.destaque h3{margin-bottom:6px}
+.destaque p{color:var(--cinza);font-size:.95rem}
+.fiz{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.fiz span{font-size:.75rem;border:1px solid rgba(201,164,92,.45);color:var(--dourado);border-radius:999px;padding:3px 11px}
+
+/* todos os trabalhos */
+.filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.filtros button{font-family:Poppins,sans-serif;font-size:.9rem;background:transparent;border:1px solid rgba(15,15,15,.2);color:var(--preto);border-radius:999px;padding:9px 18px;cursor:pointer;transition:all .2s}
+.filtros button:hover{border-color:var(--bordo);color:var(--bordo)}
+.filtros button[aria-pressed="true"]{background:var(--bordo);border-color:var(--bordo);color:var(--branco)}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.item{transition:opacity .35s,transform .35s}
+.item.oculto{display:none}
+.item .legenda{margin-top:12px;font-size:.92rem}
+.item .legenda b{font-weight:600;display:block}
+.item .legenda span{color:#6f6662;font-size:.82rem}
+
+/* serviços */
+.servicos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.servico{background:linear-gradient(180deg,rgba(107,30,46,.32),rgba(23,18,20,.9));border:1px solid rgba(201,164,92,.25);border-radius:var(--raio);padding:34px 28px;display:flex;flex-direction:column;transition:border-color .3s,transform .3s}
+.servico:hover{border-color:var(--dourado);transform:translateY(-4px)}
+.servico.principal{border-color:var(--dourado);box-shadow:0 0 0 1px var(--dourado) inset,0 20px 60px rgba(107,30,46,.45)}
+.servico .etiqueta{align-self:flex-start;font-family:Anton,sans-serif;letter-spacing:.14em;font-size:.72rem;background:var(--dourado);color:var(--preto);border-radius:6px;padding:3px 9px;margin-bottom:16px}
+.servico h3{margin-bottom:12px;font-size:1.5rem}
+.servico p{color:var(--cinza);font-size:.95rem;flex:1}
+.servico ul{list-style:none;margin:18px 0 24px;font-size:.9rem;color:var(--cinza)}
+.servico li{padding-left:22px;position:relative;margin-bottom:6px}
+.servico li::before{content:"✦";position:absolute;left:0;color:var(--dourado);font-size:.8rem;top:2px}
+.preco{font-family:Anton,sans-serif;font-size:1.9rem;letter-spacing:.02em;white-space:nowrap}
+.preco small{display:block;font-family:Poppins,sans-serif;font-size:.78rem;color:var(--cinza);letter-spacing:0}
+
+/* como funciona */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:p}
+.passo{position:relative;padding-top:20px;border-top:1px solid rgba(107,30,46,.35)}
+.passo b{font-family:Anton,sans-serif;font-weight:400;font-size:3rem;line-height:1;color:var(--bordo);display:block;margin-bottom:10px}
+.passo h3{font-size:1.2rem;margin-bottom:8px}
+.passo p{color:#5d5552;font-size:.95rem}
+
+/* sobre */
+.sobre{background:radial-gradient(50% 60% at 15% 50%,rgba(107,30,46,.45),transparent 70%),var(--preto-2)}
+.sobre .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.foto{aspect-ratio:4/5;border-radius:var(--raio);overflow:hidden;border:1px solid rgba(201,164,92,.45);background:linear-gradient(160deg,#2a171c,#0F0F0F);display:grid;place-items:center;position:relative}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:50% 48%}
+.foto .vazio{text-align:center;color:rgba(250,247,245,.5);font-size:.85rem}
+.foto .vazio b{display:block;font-family:'Playfair Display',serif;font-style:italic;font-size:4rem;color:var(--dourado);font-weight:500}
+.sobre blockquote{font-family:'Playfair Display',serif;font-size:clamp(1.25rem,2.4vw,1.6rem);line-height:1.5;margin:22px 0 26px}
+.sobre .assina{color:var(--cinza);font-size:.95rem}
+.sobre .assina a{color:var(--dourado);text-decoration:none}
+
+/* fechamento */
+.fecho{background:radial-gradient(70% 90% at 50% 0%,rgba(201,164,92,.18),transparent 60%),var(--bordo);text-align:center;padding:120px 0}
+.fecho h2{margin-bottom:16px}
+.fecho h2 em{color:var(--dourado)}
+.fecho .apoio{color:rgba(250,247,245,.82);margin:0 auto 36px}
+footer{padding:40px 0;font-size:.85rem;color:var(--cinza)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:none;color:var(--cinza);margin-left:18px}
+footer a:hover{color:var(--dourado)}
+
+/* botão fixo do celular */
+.zap-fixo{position:fixed;right:16px;bottom:16px;z-index:50;display:none;align-items:center;gap:8px;background:var(--dourado);color:var(--preto);font-weight:600;text-decoration:none;border-radius:999px;padding:13px 20px;box-shadow:0 10px 30px rgba(0,0,0,.45);font-size:.95rem;transform:translateY(120px);transition:transform .35s}
+.zap-fixo.visivel{transform:none}
+.zap-fixo svg{width:20px;height:20px}
+
+/* janela do vídeo */
+.janela{position:fixed;inset:0;z-index:60;background:rgba(10,8,9,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:20px}
+.janela.aberta{display:flex}
+.janela video{max-height:88svh;max-width:100%;border-radius:16px;border:1px solid rgba(201,164,92,.4)}
+.janela .fechar{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;border:1px solid var(--dourado);background:transparent;color:var(--dourado);font-size:1.5rem;cursor:pointer}
+.janela .aviso{color:var(--cinza);text-align:center}
+
+/* aparecer ao rolar */
+.sobe{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.sobe.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.sobe{opacity:1;transform:none}}
+
+/* celular */
+@media (max-width:900px){
+  .menu a:not(.btn){display:none}
+  .hero{padding:96px 0 60px;min-height:auto}
+  .hero .wrap{grid-template-columns:1fr;gap:44px;text-align:center}
+  .hero .apoio{margin-left:auto;margin-right:auto}
+  .hero .local{display:block;margin-top:6px}
+  .hero .ponto{display:none}
+  .acoes{justify-content:center}
+  .hero-video{width:min(78%,300px)}
+  .hero-video .selo{left:-18px}
+  .destaques{grid-template-columns:1fr;gap:44px;max-width:420px;margin:0 auto}
+  .grade{grid-template-columns:repeat(2,1fr);gap:14px}
+  .servicos{grid-template-columns:1fr;max-width:460px;margin:0 auto}
+  .passos{grid-template-columns:1fr 1fr;gap:28px}
+  .sobre .wrap{grid-template-columns:1fr;gap:36px}
+  .foto{max-width:340px;margin:0 auto;width:100%}
+  .cab{text-align:center}
+  .cab .apoio{margin:0 auto}
+  .filtros{justify-content:center}
+  .secao{padding:80px 0}
+  .zap-fixo{display:inline-flex}
+  footer .wrap{justify-content:center;text-align:center}
+}
+@media (max-width:420px){
+  .wrap{padding:0 18px}
+  .passos{grid-template-columns:1fr}
+  .btn{padding:14px 22px;font-size:.95rem}
+  .menu .btn{display:none}
+  .item .legenda{font-size:.85rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ============ CONFIGURAÇÃO ============
+  O número do WhatsApp fica em um lugar só: na linha "const ZAP" do script, no fim desta página.
+  Os vídeos ficam na pasta videos/ ao lado deste arquivo (1.mp4 a 9.mp4) e as capas em capas/ (1.jpg a 9.jpg).
+-->
+
+<header class="barra" id="barra">
+  <div class="wrap">
+    <a href="#topo" class="marca">Dayane Figues <b>VÍDEO</b></a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#destaques">Trabalhos</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato" class="btn btn-zap js-zap" style="padding:9px 18px;font-size:.88rem">WhatsApp</a>
+    </nav>
+  </div>
+  <div class="progresso" id="progresso"></div>
+</header>
+
+<main id="topo">
+
+<!-- 1 · TOPO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Edição de vídeo e videomaker<span class="local"><span class="ponto"> · </span>João Pessoa, PB</span></span>
+      <h1>Seu conteúdo do jeito que as pessoas <em>param para assistir.</em></h1>
+      <p class="apoio">Roteiro, gravação com celular e edição, com cuidado de produtora. Para marcas que cansaram de postar por postar.</p>
+      <div class="acoes">
+        <a class="btn btn-zap js-zap" href="#contato">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <a class="btn btn-linha" href="#destaques">Ver os trabalhos</a>
+      </div>
+    </div>
+    <div class="hero-video">
+      <div class="tela video" data-video="3" data-fundo="1" aria-label="Trabalho em destaque">
+        <div class="vazio"><b>01</b>Vídeo em destaque<br><span class="pendente">[VÍDEO]</span></div>
+      </div>
+      <div class="selo"><span>EDITADO POR MIM</span>Vou de Táxi Lisboa</div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-hidden="true">
+  <div class="trilho">
+    <span>Reels</span><span>Série</span><span>Evento</span><span>Entrevista</span><span>Motion</span><span>Bastidor</span><span>Conversa</span>
+    <span>Reels</span><span>Série</span><span>Evento</span><span>Entrevista</span><span>Motion</span><span>Bastidor</span><span>Conversa</span>
+  </div>
+</div>
+
+<!-- 2 · DESTAQUES -->
+<section class="secao" id="destaques">
+  <div class="wrap">
+    <div class="cab sobe">
+      <span class="kicker">Trabalhos em destaque</span>
+      <h2>Três vídeos que mostram <em>como eu trabalho.</em></h2>
+      <p class="apoio">Toque para assistir com som.</p>
+    </div>
+    <div class="destaques">
+      <article class="destaque sobe">
+        <div class="video" data-video="3"><div class="vazio"><b>01</b><span class="pendente">[VÍDEO]</span></div><span class="play"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></div>
+        <span class="num">01 · SÉRIE PARA REELS</span>
+        <h3>Vou de Táxi Lisboa</h3>
+        <p>Episódio da série "Você sabia?" com Marcello Cubas.</p>
+        <div class="fiz"><span>Edição</span><span>Legenda</span><span>Mapas e motion</span></div>
+      </article>
+      <article class="destaque sobe">
+        <div class="video" data-video="1"><div class="vazio"><b>02</b><span class="pendente">[VÍDEO]</span></div><span class="play"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></div>
+        <span class="num">02 · EVENTO</span>
+        <h3>Formação Empresário Experiente</h3>
+        <p>Vídeo da imersão de 3 dias da formação FEX.</p>
+        <div class="fiz"><span>Edição</span><span>Legenda</span><span>Cor</span></div>
+      </article>
+      <article class="destaque sobe">
+        <div class="video" data-video="4"><div class="vazio"><b>03</b><span class="pendente">[VÍDEO]</span></div><span class="play"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></div>
+        <span class="num">03 · CONVERSA</span>
+        <h3>The Brazilian Mecca</h3>
+        <p>Bate-papo sobre bodybuilding, em preto e branco.</p>
+        <div class="fiz"><span>Edição</span><span>Legenda</span><span>Cor</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3 · TODOS OS TRABALHOS -->
+<section class="secao claro" id="trabalhos">
+  <div class="wrap">
+    <div class="cab sobe">
+      <span class="kicker">Todos os trabalhos</span>
+      <h2>Formatos diferentes, <em>o mesmo cuidado.</em></h2>
+      <p class="apoio">Escolha o tipo de vídeo que você procura.</p>
+    </div>
+    <div class="filtros" role="group" aria-label="Filtrar trabalhos">
+      <button type="button" aria-pressed="true" data-filtro="todos">Todos</button>
+      <button type="button" aria-pressed="false" data-filtro="reels">Reels</button>
+      <button type="button" aria-pressed="false" data-filtro="evento">Evento</button>
+      <button type="button" aria-pressed="false" data-filtro="motion">Motion</button>
+    </div>
+    <div class="grade">
+      <article class="item" data-tipo="reels">
+        <div class="video" data-video="6"><div class="vazio"><b>04</b><span class="pendente">[VÍDEO]</span></div><span class="play"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></div>
+        <div class="legenda"><b>Oi, Gabi!</b><span>Reels · entrevista · The Brazilian Mecca </span></div>
+      </article>
+      <article class="item" data-tipo="reels">
+        <div class="video" data-video="8"><div class="vazio"><b>05</b><span class="pendente">[VÍDEO]</span></div><span class="play"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></div>
+        <div class="legenda"><b>Como a edição prende a atenção</b><span>Reels falado · Brabo </span></div>
+      </article>
+      <article class="item" data-tipo="evento">
+        <div class="video" data-video="5"><div class="vazio"><b>06</b><span class="pendente">[VÍDEO]</span></div><span class="play"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></div>
+        <div class="legenda"><b>Bastidor do campeonato</b><span>Evento · Team Léo Schmidt </span></div>
+      </article>
+      <article class="item" data-tipo="evento">
+        <div class="video" data-video="7"><div class="vazio"><b>07</b><span class="pendente">[VÍDEO]</span></div><span class="play"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></div>
+        <div class="legenda"><b>A good dance together</b><span>Evento · festa de dança </span></div>
+      </article>
+      <article class="item" data-tipo="evento">
+        <div class="video" data-video="2"><div class="vazio"><b>08</b><span class="pendente">[VÍDEO]</span></div><span class="play"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></div>
+        <div class="legenda"><b>Havana Bar x Rua de Fogo</b><span>Evento · festa </span></div>
+      </article>
+      <article class="item" data-tipo="motion">
+        <div class="video" data-video="9"><div class="vazio"><b>09</b><span class="pendente">[VÍDEO]</span></div><span class="play"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></div>
+        <div class="legenda"><b>A técnica da neurociência</b><span>Motion · vídeo animado </span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · SERVIÇOS -->
+<section class="secao" id="servicos">
+  <div class="wrap">
+    <div class="cab sobe">
+      <span class="kicker">O que eu faço</span>
+      <h2>Do jeito que a sua marca <em>precisa agora.</em></h2>
+      <p class="apoio">Você pode começar com um vídeo e seguir comigo todo mês.</p>
+    </div>
+    <div class="servicos">
+      <article class="servico sobe">
+        <h3>Edição de vídeo</h3>
+        <p>Você grava, eu edito. O vídeo ganha ritmo, legenda e a cara da sua marca.</p>
+        <ul><li>Cortes no ritmo certo</li><li>Legenda, música e efeitos</li><li>Ajuste de cor e de áudio</li></ul>
+        <div class="preco"><small>a partir de</small>R$&nbsp;60 <small>por vídeo</small></div>
+      </article>
+      <article class="servico principal sobe">
+        <span class="etiqueta">COMPLETO</span>
+        <h3>Vídeo completo</h3>
+        <p>Eu cuido de tudo, da ideia ao vídeo pronto para postar.</p>
+        <ul><li>Roteiro</li><li>Gravação com celular</li><li>Edição completa</li></ul>
+        <div class="preco"><small>a partir de</small>R$&nbsp;200 <small>por vídeo</small></div>
+      </article>
+      <article class="servico sobe">
+        <h3>Pacote mensal</h3>
+        <p>Vídeos todo mês, com planejamento, para a sua marca aparecer com constância.</p>
+        <ul><li>Calendário de vídeos</li><li>Edição ou vídeo completo</li><li>Prioridade na agenda</li></ul>
+        <div class="preco" style="font-size:1.4rem">Sob consulta <small>conforme a quantidade de vídeos</small></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="filete"></div>
+
+<!-- 5 · COMO FUNCIONA -->
+<section class="secao claro" id="como">
+  <div class="wrap">
+    <div class="cab sobe">
+      <span class="kicker">Como funciona</span>
+      <h2>Quatro passos, <em>sem complicação.</em></h2>
+    </div>
+    <div class="passos">
+      <div class="passo sobe"><b>01</b><h3>Conversa</h3><p>Você me chama no WhatsApp e me conta sobre a sua marca e o que quer mostrar.</p></div>
+      <div class="passo sobe"><b>02</b><h3>Ideia e roteiro</h3><p>Eu proponho a ideia de cada vídeo e combinamos o formato e o prazo.</p></div>
+      <div class="passo sobe"><b>03</b><h3>Gravação</h3><p>Você me envia o material, ou eu gravo com você, com o celular.</p></div>
+      <div class="passo sobe"><b>04</b><h3>Edição e ajustes</h3><p>Eu entrego o vídeo editado e faço as revisões combinadas até ficar do seu jeito.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · SOBRE -->
+<section class="secao sobre" id="sobre">
+  <div class="wrap">
+    <div class="foto sobe">
+      <div class="vazio"><b>DF</b><span class="pendente">[FOTO DA DAYANE]</span></div>
+    </div>
+    <div class="sobe">
+      <span class="kicker">Sobre mim</span>
+      <blockquote>Eu comecei com um computador de R$ 500 comprado na OLX e a TV da minha mãe como monitor. Aprendi a editar, conquistei meus primeiros clientes e entendi que vídeo bom nasce do cuidado, em qualquer equipamento. Hoje eu ajudo marcas e mulheres que estão começando a criar conteúdo que as pessoas param para assistir.</blockquote>
+      <p class="assina">Dayane Figues · João Pessoa, PB · <a href="https://www.instagram.com/dayanefigues/" target="_blank" rel="noopener">@dayanefigues</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · FECHAMENTO -->
+<section class="fecho" id="contato">
+  <div class="wrap sobe">
+    <span class="kicker">Vamos conversar</span>
+    <h2 style="margin-top:14px">Vamos fazer o seu <em>próximo vídeo?</em></h2>
+    <p class="apoio">Me conta sobre a sua marca. Eu respondo pessoalmente.</p>
+    <a class="btn btn-zap js-zap" href="#contato">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1 2.7 11.6 11.6 0 0 0 4.5 4c1.7.7 2.3.8 3.1.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+      Chamar no WhatsApp
+    </a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Dayane Figues · Edição de vídeo e videomaker</span>
+    <span><a href="https://www.instagram.com/dayanefigues/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@dayanefigues" target="_blank" rel="noopener">TikTok</a></span>
+  </div>
+</footer>
+
+<a class="zap-fixo js-zap" id="zapFixo" href="#contato" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Z"/></svg>
+  WhatsApp
+</a>
+
+<div class="janela" id="janela" role="dialog" aria-modal="true" aria-label="Vídeo">
+  <button class="fechar" id="fechar" aria-label="Fechar">×</button>
+  <div id="palco"></div>
+</div>
+
+<script>
+// ===== Número do WhatsApp: troque só aqui (55 + DDD + número, sem espaço) =====
+const ZAP = "5583991755503";
+const MSG = "Oi, Dayane! Vi seu portfólio e quero conversar sobre vídeos para a minha marca.";
+// ===== Vídeos que já estão na pasta videos/ (com a capa em capas/) e a foto em img/dayane.jpg =====
+const PRONTOS = [1,2,3,4,5,6,7,8,9];   // ex.: [1,2,3,4,5,6,7,8,9]
+const TEM_FOTO = true;
+
+if (TEM_FOTO) {
+  const f = document.createElement("img");
+  f.src = "img/dayane.jpg"; f.alt = "Dayane Figues";
+  document.querySelector(".foto").prepend(f);
+  document.querySelector(".foto .vazio").remove();
+}
+
+if (ZAP) {
+  const link = "https://wa.me/" + ZAP + "?text=" + encodeURIComponent(MSG);
+  document.querySelectorAll(".js-zap").forEach(a => { a.href = link; a.target = "_blank"; a.rel = "noopener"; });
+}
+
+// vídeos: carregam só quando aparecem na tela
+const temVideo = {};
+document.querySelectorAll(".video[data-video]").forEach(card => {
+  const n = card.dataset.video;
+  card.addEventListener("click", () => abrir(n));
+  if (!PRONTOS.includes(Number(n))) return;
+  const v = document.createElement("video");
+  v.muted = true; v.loop = true; v.playsInline = true; v.preload = "none";
+  v.setAttribute("muted", ""); v.setAttribute("playsinline", "");
+  v.poster = "capas/" + n + ".jpg";
+  v.dataset.src = "videos/" + n + ".mp4";
+  v.addEventListener("loadeddata", () => { card.classList.add("pronto"); temVideo[n] = true; });
+  card.prepend(v);
+});
+const olho = new IntersectionObserver(es => es.forEach(e => {
+  const v = e.target.querySelector("video");
+  if (!v) return;
+  if (e.isIntersecting) {
+    if (!v.src) { v.src = v.dataset.src; v.onerror = () => {}; }
+    v.play().catch(() => {});
+  } else { v.pause(); }
+}), { threshold: .35 });
+document.querySelectorAll(".video[data-video]").forEach(c => olho.observe(c));
+
+// janela com som
+const janela = document.getElementById("janela"), palco = document.getElementById("palco");
+function abrir(n) {
+  palco.innerHTML = "";
+  if (temVideo[n]) {
+    const v = document.createElement("video");
+    v.src = "videos/" + n + ".mp4"; v.controls = true; v.autoplay = true; v.playsInline = true;
+    palco.appendChild(v);
+  } else {
+    palco.innerHTML = '<p class="aviso">O vídeo ' + n + ' ainda não foi colocado na página.</p>';
+  }
+  janela.classList.add("aberta");
+  document.body.style.overflow = "hidden";
+}
+function fechar() { janela.classList.remove("aberta"); palco.innerHTML = ""; document.body.style.overflow = ""; }
+document.getElementById("fechar").onclick = fechar;
+janela.addEventListener("click", e => { if (e.target === janela) fechar(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") fechar(); });
+
+// filtros
+const botoes = document.querySelectorAll(".filtros button");
+botoes.forEach(b => b.addEventListener("click", () => {
+  botoes.forEach(x => x.setAttribute("aria-pressed", x === b));
+  const f = b.dataset.filtro;
+  document.querySelectorAll(".item").forEach(i => i.classList.toggle("oculto", f !== "todos" && i.dataset.tipo !== f));
+}));
+
+// topo, progresso e botão fixo
+const barra = document.getElementById("barra"), prog = document.getElementById("progresso"), fixo = document.getElementById("zapFixo");
+const contato = document.getElementById("contato");
+function rolar() {
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  barra.classList.toggle("solida", y > 40);
+  prog.style.width = (h > 0 ? y / h * 100 : 0) + "%";
+  const fimVisivel = contato.getBoundingClientRect().top < innerHeight;
+  fixo.classList.toggle("visivel", y > innerHeight * .6 && !fimVisivel);
+}
+addEventListener("scroll", rolar, { passive: true }); rolar();
+
+// aparecer ao rolar
+const sobe = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("visto"); sobe.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll(".sobe").forEach(el => sobe.observe(el));
+</script>
+</body>
+</html>
